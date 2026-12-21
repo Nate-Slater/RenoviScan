@@ -6,7 +6,6 @@ import android.graphics.Color;
 import android.net.Uri;
 import android.os.Bundle;
 import android.text.Editable;
-import android.text.InputType;
 import android.text.TextWatcher;
 import android.view.View;
 import android.widget.Button;
@@ -182,7 +181,7 @@ public final class EstimateActivity extends Activity {
         shop.addView(Ui.body(this,
                 "Open a search for local hardware stores or a retailer's product results. Verify price, stock, delivery, and product suitability with the seller."));
         zipInput = Ui.input(this, "ZIP code (optional)", false);
-        zipInput.setInputType(InputType.TYPE_CLASS_NUMBER);
+        zipInput.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
         zipInput.setText(project.zip);
         zipInput.setHint("5-digit ZIP");
         zipInput.addTextChangedListener(new TextWatcher() {
