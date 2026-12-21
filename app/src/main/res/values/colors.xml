@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#14231D</color>
+    <color name="forest">#175C45</color>
+    <color name="forest_dark">#0E3F30</color>
+    <color name="mint">#D8EEE4</color>
+    <color name="cream">#F6F3EB</color>
+    <color name="amber">#D99036</color>
+    <color name="muted">#64716B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="line">#D8DED9</color>
+    <color name="danger">#A33A32</color>
+    <color name="warning">#A33A32</color>
+</resources>

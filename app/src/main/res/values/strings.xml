@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RenoviScan</string>
+    <string name="app_tagline">Preview the floor. Plan the project.</string>
+    <string name="take_photo">Take a room photo</string>
+    <string name="import_photo">Import a photo</string>
+    <string name="continue_project">Continue saved project</string>
+    <string name="zip_hint">ZIP code for local store searches</string>
+    <string name="align_floor">Align the floor</string>
+    <string name="align_help">Drag the four dots to the floor corners. Pinch is not required; tap Reset for a fresh alignment.</string>
+    <string name="materials">Choose a finish</string>
+    <string name="estimate">Estimate &amp; how-to</string>
+    <string name="before_after">Hold to compare</string>
+    <string name="reset_corners">Reset corners</string>
+    <string name="project_inputs">Project inputs</string>
+    <string name="width_ft">Floor width (ft)</string>
+    <string name="depth_ft">Floor depth (ft)</string>
+    <string name="waste_pct">Waste allowance (%)</string>
+    <string name="unit_price">Material price ($/sq ft)</string>
+    <string name="update_estimate">Update estimate</string>
+    <string name="cost_breakdown">DIY cost breakdown</string>
+    <string name="tools_needed">Tools &amp; supplies</string>
+    <string name="how_to">How to do the swap</string>
+    <string name="local_options">Local options</string>
+    <string name="find_stores">Find nearby hardware stores</string>
+    <string name="search_material">Search local material options</string>
+    <string name="estimate_disclaimer">Planning estimate only. Confirm measurements, product coverage, local prices, stock, tax, delivery, and code requirements before buying.</string>
+    <string name="install_disclaimer">General DIY sequence only. Product instructions and local codes take priority. Stop and consult a qualified professional for structural damage, unsafe conditions, or work beyond your skill level.</string>
+</resources>
